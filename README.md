@@ -1,43 +1,42 @@
-<h1 align="center">Hi there, I'm Nguyễn Phương Linh.</h1>
+<h1 align="center">Hi there, I'm Nguyễn Phương Linh 👋</h1>
 
-- I had the opportunity to start college at 14, and started working at 16 years old. I am interested in data analytics as well as software development.
-- Moreover, I also have experience in teaching and testing
+<p align="center">
+  <b>Software developer · AI applications · Data analytics</b>
+</p>
 
-I am always open to new opportunities and challenges. 
-If you want to get in touch with me, direct message through my social or contact me at: [linhphuong13.work@gmail.com](mailto:linhphuong13.work@gmail.com). You can visit my [my online website.]() in order to know more about me.
+<p align="center">
+  <a href="mailto:linhphuong13.work@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/phuong-nguyen-linh-849321316/">LinkedIn</a> ·
+  <a href="https://www.facebook.com/linhng.lnih/">Facebook</a> ·
+  <a href="https://www.instagram.com/linhng.lnih">Instagram</a>
+</p>
 
+## About me
 
-<br>
-<h2 align="center"><em>Social Media</em></h2>
-<div align="center" width="200">
-  <a href="https://www.facebook.com/linhng.lnih/" target="blank">
-    <img width="100" src="https://img.icons8.com/?size=100&id=7G8SbVTEKWQq&format=png&color=73b0bb" alt="facebook" />
-  </a>
-  <a href="https://www.linkedin.com/in/phuong-nguyen-linh-849321316/" target="blank">
-    <img width="100" src="https://img.icons8.com/?size=100&id=ErvuoIU4kAzh&format=png&color=73b0bb" alt="linkedin" />
-  </a>
-  <a href="https://www.instagram.com/linhng.lnih" target="blank">
-    <img width="100" src="https://img.icons8.com/?size=100&id=Ns8Oze9tK1Y7&format=png&color=73b0bb" alt="instagram" />
-  </a>
-</div>
+- 🎓 Started college at 14 and began working at 16
+- 💻 I build web products, often with an AI feature at their core
+- 📊 Interested in data analytics and software development
+- 🧑‍🏫 Experienced in teaching and software testing
+- 🤝 Open to new opportunities and challenges
 
+## Featured projects
 
-<br>
-<h2 align="center"><em>GitHub Stats</em></h2>
-<br>
-<div align=center>
-  <a href="#" title="LinhPhg">
-    <img width="300" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinhPhuong14&theme=city_lights&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
-  </a>
-  &nbsp;
-  &nbsp;
-  <a href="#" title="LinhPhg">
-    <img width="420" align="center" src="https://github-readme-stats.vercel.app/api?username=LinhPhuong14&theme=city_lights&show_icons=true&hide_border=false&count_private=false&hide=contribs,prs" />
-  </a>
-  &nbsp;
-  &nbsp;
-</div>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[LAMVI](https://github.com/LinhPhuong14/LAMVI)** · [website](https://lamvi.vercel.app) | Online store for handmade *giấy dó* paper lanterns, with QR gift messages and an AI mascot | React, Express, Supabase, Three.js |
+| **[LUMIA](https://github.com/LinhPhuong14/LUMIA)** · [website](https://lumia-amber.vercel.app) | Wellness app that pairs a physical box with a 21-day digital journey for sleep and meditation | Next.js, TypeScript, Supabase, OpenAI |
+| **MediFlow** · [demo](https://mediflow-demo.vercel.app) | Healthcare assistant with AI agents for patient intake, routing and voice | Next.js, NestJS, MongoDB |
+| **[EDUSEEN AI](https://github.com/LinhPhuong14/EDUSEEN_AI)** | Real-time sign recognition from a webcam, running on CPU | Python, PyTorch, MediaPipe |
+| **[MiRRA](https://github.com/LinhPhuong14/ICC25_MiRRA)** | Interactive clothing kiosk with body tracking, voice input and a phone remote | Next.js, Socket.IO, MediaPipe |
 
+## Tech stack
 
----
+<p>
+  <img alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Express, NestJS, Tailwind CSS, PostgreSQL, MongoDB, Supabase, FastAPI, PyTorch" src="https://skillicons.dev/icons?i=py,ts,js,react,nextjs,nodejs,express,nestjs,tailwind,postgres,mongodb,supabase,fastapi,pytorch&perline=7" />
+</p>
 
+## GitHub activity
+
+<p>
+  <img alt="Linh's GitHub contribution streak" src="https://streak-stats.demolab.com/?user=LinhPhuong14&theme=city-lights" />
+</p>
